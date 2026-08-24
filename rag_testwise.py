@@ -7,7 +7,7 @@ from sentence_transformers import SentenceTransformer
 # CONFIGURATION
 # ============================================================
 
-CSV_FILE = "testcases.csv"
+CSV_FILE = "testcases.cs"
 CHROMA_PATH = "./chroma_db"
 COLLECTION_NAME = "automotive_test_cases"
 
